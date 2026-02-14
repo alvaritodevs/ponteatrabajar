@@ -90,7 +90,7 @@ Abre el archivo `main.py` con tu editor de texto favorito y modifica las siguien
 ELEVENLABS_API_KEY = "tu_api_key_aqui"  # ← Cambia esto
 AGENT_ID = "tu_agent_id_aqui"  # ← Cambia esto
 AGENT_PHONE_NUMBER_ID = "tu_phone_number_id_aqui"  # ← Cambia esto
-TO_NUMBER = "+34623199787"  # ← Cambia esto por el número al que quieres llamar
+TO_NUMBER = "tu_numero"  # ← Cambia esto por el número al que quieres llamar
 ```
 
 #### ¿Dónde encuentro estos datos?
@@ -277,3 +277,4 @@ Ahora que has leído las instrucciones:
 ---
 
 **Última actualización**: Febrero 2026
+
